@@ -1,0 +1,1 @@
+{"description":"Steady Momentum Equities: risk-adjusted momentum US equities paper-trading bot for predicted.gg (MPPM gamma=10).","engines":{"node":">=22"},"name":"predicted-stocks-20261222","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
